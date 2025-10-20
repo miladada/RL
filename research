@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, champagne-scale=1.0">
+    <title>Ralph Lauren Modern Romantics - 가을/겨울 2025-2026</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f8f1e9; /* 랄프로렌의 뉴트럴 톤 반영 */
+            color: #2b2d42; /* 다크 네이비 */
+        }
+        header {
+            background-color: #2b2d42;
+            color: #f8f1e9;
+            text-align: center;
+            padding: 2em;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 2.5em;
+            font-weight: 300;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        .section {
+            background-color: #fff;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+            margin-bottom: 20px;
+            padding: 20px;
+        }
+        .section h2 {
+            color: #8d5524; /* 버건디 톤 */
+            font-size: 1.8em;
+            margin-bottom: 10px;
+        }
+        .section ul {
+            list-style-type: none;
+            padding: 0;
+        }
+        .section ul li {
+            margin-bottom: 10px;
+            line-height: 1.6;
+        }
+        .section ul li strong {
+            color: #2b2d42;
+        }
+        .highlight {
+            background-color: #e6d5b8; /* 샴페인 톤 */
+            padding: 15px;
+            border-left: 5px solid #8d5524;
+            margin-bottom: 15px;
+        }
+        .image-placeholder {
+            background-color: #e6d5b8;
+            height: 200px;
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 20px;
+            color: #2b2d42;
+            font-style: italic;
+        }
+        footer {
+            text-align: center;
+            padding: 1em;
+            background-color: #2b2d42;
+            color: #f8f1e9;
+            position: relative;
+            bottom: 0;
+            width: 100%;
+        }
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 1.8em;
+            }
+            .section h2 {
+                font-size: 1.5em;
+            }
+            .container {
+                padding: 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Ralph Lauren: Modern Romantics<br>가을/겨울 2025-2026</h1>
+    </header>
+    <div class="container">
+        <!-- 테마 컨셉 -->
+        <div class="section">
+            <h2>테마의 핵심 컨셉</h2>
+            <div class="image-placeholder">이미지: 에드워디안 레이스 드레스 룩</div>
+            <p>모던 로맨틱스는 에드워디안 시대의 우아함과 1980년대 랄프로렌의 빈티지 로맨스를 현대적으로 재해석한 테마로, 부드러운 감성과 현대적 실루엣의 조화를 추구합니다.</p>
+            <ul>
+                <li><strong>영감</strong>: 에드워디안 드레스 코드, 1980년대 캠페인, TikTok '로맨스 리턴' 트렌드</li>
+                <li><strong>목표</strong>: 전통 럭셔리와 젊은 세대의 취향 융합, 유니섹스 요소 강화</li>
+            </ul>
+        </div>
+
+        <!-- 디자인 요소 -->
+        <div class="section">
+            <h2>주요 디자인 요소</h2>
+            <div class="highlight">
+                <p><strong>키 룩</strong>: 플로럴 레이스 맥시 드레스 + 메탈릭 벨트 + 카우보이 부티 (여성), 다크 그린 벨벳 블레이저 + 화이트 실크 셔츠 (남성)</p>
+            </div>
+            <ul>
+                <li><strong>실루엣</strong>: 부드러운 드레이핑, 러플 디테일, 슬림핏 블레이저 + 와이드 팬츠</li>
+                <li><strong>소재</strong>: 시폰, 벨벳, 실크, 울 트위드, 레이스 자수</li>
+                <li><strong>컬러 팔레트</strong>: 다크 그린, 네이비, 블랙, 버건디, 아이보리, 샴페인, 메탈릭 실버/골드</li>
+                <li><strong>패턴</strong>: 플로럴 자수, 페이즐리, 미니멀 체크</li>
+                <li><strong>액세서리</strong>: 가죽 벨트, 챤들리어 이어링, 카우보이 부티(Quinn), Ralph Satchel</li>
+            </ul>
+        </div>
+
+        <!-- 컬렉션 하이라이트 -->
+        <div class="section">
+            <h2>컬렉션 하이라이트</h2>
+            <div class="image-placeholder">이미지: 뉴욕 트라이베카 런웨이 장면</div>
+            <ul>
+                <li><strong>런웨이 쇼</strong>: 2025년 4월, 뉴욕 트라이베카 잭 셰인먼 갤러리</li>
+                <li><strong>참석자</strong>: 앤 해서웨이, 나오미 와츠, 미셸 윌리엄스</li>
+                <li><strong>주요 피스</strong>:
+                    <ul>
+                        <li>레이스 드레스: 투명 소매, 플리츠 스커트 (TikTok 바이럴)</li>
+                        <li>벨벳 수트: 다크 그린, 현대적 테일러링</li>
+                        <li>럭셔리 니트: 러플 디테일 캐시미어 스웨터</li>
+                    </ul>
+                </li>
+                <li><strong>디지털</strong>: X 플랫폼 #RalphLaurenFW25로 수백만 뷰 기록</li>
+            </ul>
+        </div>
+
+        <!-- 시장 반응 -->
+        <div class="section">
+            <h2>시장 반응 및 영향</h2>
+            <div class="highlight">
+                <p><strong>소셜 미디어</strong>: 앤 해서웨이의 블랙 레이스 드레스 룩이 X에서 화제</p>
+            </div>
+            <ul>
+                <li><strong>소비자</strong>: Z세대/밀레니얼의 '로맨스 리턴' 호응, 중장년층 충성도 유지</li>
+                <li><strong>업계</strong>: 젠더리스 패션 선도, 구찌/샤넬과 경쟁</li>
+                <li><strong>매출</strong>: 여성복/액세서리 매출 성장 기여</li>
+                <li><strong>글로벌</strong>: 아시아(한국, 일본)에서 로맨틱 룩 인기</li>
+            </ul>
+        </div>
+
+        <!-- 스타일링 팁 -->
+        <div class="section">
+            <h2>스타일링 팁</h2>
+            <ul>
+                <li><strong>일상 룩</strong>: 플로럴 블라우스 + 테일러드 트라우저 + 가죽 벨트</li>
+                <li><strong>이브닝 룩</strong>: 레이스 맥시 드레스 + 챤들리어 이어링 + Ralph Satchel</li>
+                <li><strong>유니섹스</strong>: 벨벳 블레이저 + 화이트 셔츠 + 와이드 팬츠</li>
+            </ul>
+        </div>
+    </div>
+    <footer>
+        <p>© 2025 Ralph Lauren | 데이터: 2025년 10월 20일 기준 | ralphlauren.com에서 더 알아보기</p>
+    </footer>
+</body>
+</html>
